@@ -6,4 +6,4 @@ Bu günlükte Bilgisayar Mühendisliğine Giriş dersinde öğrendiğim konular�
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
-| 19.12.2026 | Onaltılık Sayıyı Onluk Sisteme Çevrirme | [hex/hex-notu.md](hex/hex-notu.md) |
+| 19.12.2026 | Onaltılık Sayıyı Onluk Sisteme Çevirme | [hex/hex-notu.md](hex/hex-notu.md) |
